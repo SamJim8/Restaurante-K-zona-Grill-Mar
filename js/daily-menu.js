@@ -8,8 +8,18 @@ const DIARY_MENU_CONFIG = {
     "https://script.google.com/macros/s/AKfycbyziNUwUscOdG0VBnhWO7sopD4oWOCwEGFY0SyqOvnLdfSrr2wLNmJaXrR7qlqHCiYJlA/exec",
 
   sheetGidsByMonth: [
-    809953540, 0, 1318363453, 1656569497, 1894987393, 1214624297, 2016672776,
-    1045389944, 1845539428, 569415544, 952435126,
+  809953540,  // Enero
+  0,          // Febrero
+  1318363453, // Marzo
+  1656569497, // Abril
+  1894987393, // Mayo
+  1214624297, // Junio
+  2016672776, // Julio
+  1045389944, // Agosto
+  647064346,  // Septiembre
+  1845539428, // Octubre
+  569415544,  // Noviembre
+  952435126,  // Diciembre
   ],
 };
 
